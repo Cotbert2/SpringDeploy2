@@ -52,7 +52,7 @@ services:
     image: cotbert2/frontend-aws:aws
     restart: unless-stopped
     ports:
-      - "4200:80"
+      - "80:80"
     depends_on:
       - categories
       - products
